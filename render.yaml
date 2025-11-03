@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bd-nid-ocr
+    env: docker
+    plan: free
+    autoDeploy: true
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
